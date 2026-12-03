@@ -8,7 +8,7 @@ Frontend developer based in Hannover, Germany. I build responsive web interfaces
 
 ### Client work
 
-- **[Imperium Artes](https://www.imperiumartes.com/)** – website for a performing arts company in Venezuela. Built in collaboration with a design team: I developed the full codebase, the contact form, and set up domain and hosting before handing the project over to the client.
+- **[Imperium Artes](https://www.imperiumartes.com/)** – website for a Venezuelan performing arts company. I turned the design team's mockups into a responsive site (HTML, CSS, JavaScript), built the contact form, set up domain and hosting, and handed it over to the client.
 
 ### Currently
 
