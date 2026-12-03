@@ -1,9 +1,10 @@
 ## Rafael Muñoz
 
-Frontend developer based in Hannover, Germany. I build responsive web interfaces with **HTML, CSS, JavaScript and React**.
+Web developer based in Hannover, Germany. I build responsive web interfaces with **HTML, CSS, JavaScript and React**, and backends with **PHP and MySQL**.
 
 ### Projects
 
+- **[PHP Helpdesk](https://github.com/rafaelmunoz-dev/php-helpdesk)** – IT ticket system in plain PHP 8.3 and MySQL (no framework): roles, ticket workflow, internal notes, CSRF protection, PHPUnit tests, Docker and CI
 - **[Frontend Mentor Challenges](https://github.com/rafaelmunoz-dev/Frontend-mentor-challenges)** – responsive UI components with semantic HTML and accessible CSS
 
 ### Client work
@@ -12,7 +13,7 @@ Frontend developer based in Hannover, Germany. I build responsive web interfaces
 
 ### Currently
 
-Building new portfolio projects with JavaScript and PHP.
+Building new portfolio projects with React and PHP.
 
 ### Contact
 
